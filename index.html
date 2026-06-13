@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTrends 2026: Inteligência de Mercado em Café e Uva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="complementary" aria-label="Ferramentas de Acessibilidade">
+        <div class="container accessibility-container">
+            <span>Acessibilidade:</span>
+            <div class="btn-group">
+                <button id="btn-font-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+                <button id="btn-font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+                <button id="btn-contrast" aria-label="Alternar alto contraste">Alto Contraste</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">Agro<span>Trends</span></div>
+            <a href="#cta-section" class="btn btn-primary-nav">Baixar Relatório Gratuito</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Relatório Exclusivo de Mercado 2026</span>
+                <h1>O Futuro do Café e da Uva no Agronegócio</h1>
+                <p>Descubra se o consumo global de café realmente estagnou e como as novas tecnologias de cultivo de uva estão gerando lucros recordes. Dados cruciais para produtores, investidores e distribuidores.</p>
+                <div class="hero-actions">
+                    <a href="#cta-section" class="btn btn-primary">Garantir Acesso Imediato</a>
+                    <a href="#charts-section" class="btn btn-secondary">Ver Indicadores</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="charts-section" class="insights-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Análise de Cenário e Dados Reais</h2>
+                <p>Abaixo estão os pilares macroeconômicos que estão transformando o manejo e o consumo neste ano.</p>
+            </div>
+            
+            <div class="grid-insights">
+                <div class="insight-card">
+                    <div class="card-icon">☕</div>
+                    <h3>O Paradoxo do Café</h3>
+                    <p>O consumo em volume estabilizou, mas o valor de mercado disparou. O consumidor moderno troca quantidade por qualidade extrema (cafés especiais e de origem controlada). Quem não se adaptar à gourmetização perderá margem.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="card-icon">🍇</div>
+                    <h3>A Revolução da Uva</h3>
+                    <p>A produção de uvas de mesa e viníferas enfrenta o desafio climático com biotecnologia. O mercado exige variedades sem sementes e resistência a pragas, garantindo safras altamente lucrativas mesmo em períodos de oscilação térmica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tendências e Projeções para 2026/2027</h2>
+                <p>Navegue pelos principais fatores de impacto mapeados pelos nossos especialistas de campo.</p>
+            </div>
+            
+            <div class="carousel-container">
+                <div class="carousel-track" id="carousel-track">
+                    </div>
+                <div class="carousel-controls">
+                    <button id="carousel-prev" class="btn-carousel" aria-label="Slide Anterior">«</button>
+                    <button id="carousel-next" class="btn-carousel" aria-label="Próximo Slide">»</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Perguntas Frequentes do Setor</h2>
+                <p>Esclareça suas principais dúvidas sobre o comportamento do mercado agrícola atual.</p>
+            </div>
+            
+            <div class="accordion" id="faq-accordion">
+                </div>
+        </div>
+    </section>
+
+    <section id="cta-section" class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2>Não tome decisões estratégicas no escuro.</h2>
+                <p>Baixe agora o infográfico completo com gráficos de consumo de café e mapas de produtividade de uva por região. O material é gratuito por tempo limitado.</p>
+                
+                <form class="cta-form" id="lead-form" onsubmit="event.preventDefault(); alert('Acesso liberado! O link do relatório foi enviado para o seu e-mail.');">
+                    <input type="text" placeholder="Seu nome completo" required aria-label="Nome completo">
+                    <input type="email" placeholder="Seu melhor e-mail corporativo" required aria-label="E-mail corporativo">
+                    <button type="submit" class="btn btn-submit">Receber Relatório Grátis</button>
+                </form>
+                <p class="form-disclaimer">🔒 Seus dados estão seguros conosco. Respeitamos a LGPD.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 AgroTrends Inteligência de Mercado. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
